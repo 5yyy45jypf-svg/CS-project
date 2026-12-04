@@ -19,7 +19,7 @@ from studycrowd_assignment_en import (
     quarter_slots, report_full, report_slot, transaction,
 )
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 SOURCE = BASE / "study_spots (1).db"
 STATE = BASE / "room_assignment_v8_state.db"
 
