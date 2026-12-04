@@ -1,13 +1,18 @@
 import streamlit as st
-from Feature_01 import return_even
-from Feature_02 import return_odd
+st.set_page_config(page_title="StudyCrowd", page_icon="📚")
 
-original_list = [i for i in range(10)]
+st.title("📚 StudyCrowd")
+st.subheader("More study spaces for students at HSG")
 
-even_list = return_even(original_list)
-odd_list = return_odd(original_list)
+st.write(
+    "The library is often full, while other rooms on campus stay empty. "
+    "StudyCrowd shows you which rooms are free and helps you find a place to study."
+)
 
-st.write("Hooray, we connected everything!")
+st.page_link(
+    "pages/room_assignment_demo_v10.py",
+    label="Find a study space now",
+    icon="👉",
+)
 
-st.write(even_list) 
-st.write(odd_list)
+st.caption("Group 04.04")
