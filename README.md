@@ -1,3 +1,0 @@
-This is the description of Group 04.04, we will ...
-
-Here is how it works
